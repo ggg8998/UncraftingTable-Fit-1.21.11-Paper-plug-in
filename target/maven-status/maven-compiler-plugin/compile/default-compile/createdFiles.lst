@@ -1,0 +1,9 @@
+com\example\uncrafting\recipe\RecipeParser.class
+com\example\uncrafting\gui\UncraftingGUI.class
+com\example\uncrafting\UncraftingTablePlugin.class
+com\example\uncrafting\recipe\RecipeVariant.class
+com\example\uncrafting\listener\GUIListener.class
+com\example\uncrafting\recipe\RecipeParser$MaterialChoiceInfo.class
+com\example\uncrafting\command\UncraftCommand.class
+com\example\uncrafting\config\ConfigManager.class
+com\example\uncrafting\recipe\RecipeCycler.class

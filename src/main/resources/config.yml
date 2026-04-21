@@ -1,0 +1,2 @@
+# 是否要求输入数量等于配方产出数量（公平交换机制）
+require-exact-amount: true
